@@ -1,5 +1,6 @@
 import Home from './Home'
 import VideoPage from './VideoPage'
+import Error from './Error'
 import './App.css'
 import { createBrowserRouter,RouterProvider } from 'react-router-dom'
 function App() {
@@ -11,6 +12,10 @@ function App() {
     {
       path:'/videoPage/:id',
       element:<VideoPage/>
+    },
+    {
+      path:'/err',
+      element:<Error/>
     }
 
   ])
